@@ -27,7 +27,7 @@ File yang dipakai: `agents_pick_rates.csv` dari folder data 2024.
 ├── dataset/
 │   └── agents_pick_rates.csv
 └── notebook/
-    └── valorant-champions-2024-seoul-agent-pick-rates.ipynb
+    └── Final_Project_Aljabar_Linear.ipynb
 ```
 
 ## Cara Menjalankan
