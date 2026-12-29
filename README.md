@@ -1,8 +1,8 @@
 # Analisis Pick Rate Agent di Valorant Champions 2024 Seoul
 
-Final Project (EAS) Aljabar Linier 2026.
+Final Project (EAS) Aljabar Linier 2026
 
-## Anggota Kelompok
+## Anggota Kelompok Izin Maba Pamit
 
 | Nama | NRP |
 |---|---|
@@ -40,7 +40,7 @@ File yang dipakai: `agents_pick_rates.csv` dari folder data 2024.
 3. Buka notebook:
    ```
    cd notebook
-   jupyter notebook valorant-champions-2024-seoul-agent-pick-rates.ipynb
+   jupyter notebook Final_Project_Aljabar_Linear.ipynb
    ```
 4. Jalankan semua cell secara berurutan (**Run All**).
 
