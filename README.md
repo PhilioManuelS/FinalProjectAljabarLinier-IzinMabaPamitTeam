@@ -24,7 +24,7 @@ File yang dipakai: `agents_pick_rates.csv` dari folder data 2024.
 
 ```
 ├── README.md
-├── data/
+├── dataset/
 │   └── agents_pick_rates.csv
 └── notebook/
     └── valorant-champions-2024-seoul-agent-pick-rates.ipynb
